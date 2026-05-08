@@ -1,1 +1,1 @@
-"Hello , welcome to version control"
+"Hello , welcome to github"
